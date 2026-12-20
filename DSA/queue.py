@@ -1,7 +1,7 @@
 class Node:
     def __init__(self,data):
         self.data = data
-        self.next = None
+        self.nextt = None
 
 class Queue:
     def __init__(self):
@@ -12,7 +12,7 @@ class Queue:
         if self.front == None:
             self.front = self.rear = newNode
         else:
-            self.rear.next = newNode
+            self.rear.nextt = newNode
             self.rear = newNode
 
     def dequeue(self):
@@ -21,7 +21,7 @@ class Queue:
         else:
             temp = self.front
             print("\nDeleted element",temp.data)
-            self.front = self.front.next
+            self.front = self.front.nextt
             if self.front is None:
                 self.rear is None
 
@@ -30,7 +30,7 @@ class Queue:
         print("Queue contains:")
         while temp!=None:
             print(temp.data,end = " ")
-            temp = temp.next
+            temp = temp.nextt
 
 q1 = Queue()
 q1.enqueue(Node(10))
